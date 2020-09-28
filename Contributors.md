@@ -18,6 +18,8 @@ We develop new content by following the [GitHub Flow](https://guides.github.com/
 
 `git checkout -b <feature-name>`
 
+When processing your code review changes make use of [applying multiple suggestions in a single commit](https://github.blog/changelog/2018-11-07-batching-suggested-changes/).
+
 ## Resources for teaching and designing exercises
 
 [Teaching tech together](https://teachtogether.tech/en/index.html)
