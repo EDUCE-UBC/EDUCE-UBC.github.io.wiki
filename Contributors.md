@@ -4,21 +4,53 @@ Thank you for your contributions to EDUCE material!
 
 Here a few resources to get you started.
 
+
+
 ## Git, GitHub, and GitHub Flow
 
 If you are not familiar with Git/GitHub, here a [short overview](https://guides.github.com/introduction/git-handbook/). Please complete the [lessons 1–9 and 14 of this software carpentry tutorial](http://swcarpentry.github.io/git-novice/).
 
-We follow these [conventions for commit message subject lines](https://chris.beams.io/posts/git-commit/). Good subject lines are important for collaborations, so reivew them carefully as you write them yourself or see them during code review and provide feedback.
+RStudio also [provides Git/GitHub integration](https://support.rstudio.com/hc/en-us/articles/200532077?version=1.3.959&mode=desktop) and there are many other GUIs such as the official [GitHub Desktop](https://desktop.github.com/). They are a nice point to start but often do not offer the more advanced operations of Git offered in the command-line tool.
+
+We follow these [conventions for commit message subject lines](https://chris.beams.io/posts/git-commit/). Good subject lines are essential for collaborations, so review them carefully as you write them yourself or see them during code review and provide feedback.
 
 As a TA, you will clone our remotes to your computer (do NOT fork it) and push your commits directly to them:
 
 `git clone <remote address>`
 
-We develop new content by following the [GitHub Flow](https://guides.github.com/introduction/flow/) model. In this workflow, there is a branch called `main` (or `master`, soon to be deprecated) that will at all times represent a working version of our content. When you start on new content in your local repo, you will be either given a branch name to work on or you will create and switch to a new branch named <feature-name>. Use a dash `-` for spaces in the branch name:
+We develop new content by following the [GitHub Flow](https://guides.github.com/introduction/flow/) model. In this workflow, there is a branch called `main` (or `master`, soon to be deprecated) that will at all times represent a working version of our content. When you start on new content in your local repo, you will be either given a branch name to work on or create and switch to a new branch named `<feature-name>`. Use a dash `-` for spaces in the branch name:
 
 `git checkout -b <feature-name>`
 
-When processing your code review changes make use of [applying multiple suggestions in a single commit](https://github.blog/changelog/2018-11-07-batching-suggested-changes/).
+After you have finished working on a branch and the content is ready to be merged to `main`, you will issue a [pull request](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request), i.e. other members of EDUCE will do a code review, give feedback, or approve your request to merge. You can also use the pull request to ask for help with a problem, i.e. in the end the branch won't be merged, but someone can look at your 
+
+When processing your code review changes, make use of [applying multiple suggestions in a single commit](https://github.blog/changelog/2018-11-07-batching-suggested-changes/).
+
+
+
+## Style guide
+
+For R, we follow the [tidyverse style guide](https://style.tidyverse.org/) with the following adjustment:
+
+- Use underscores `_` instead of spaces in file, directory, variable or column names
+
+- In R Markdown:
+  - Use dashes `-` for bullet points.
+  - Use asterisks `*` for \**italicized*\* or \*\***bold**\*\*.
+  - In code chunk options:
+    - Always use spaces around `=`, i.e. ` = `.
+    - Use dashes instead of spaces for code chunk name (if any).
+    - The first option after the language option is not separated by a comma `,`, e.g. ` ```{r code-chunk-name, eval = TRUE}`
+
+
+
+## The *educer* package
+
+The main product you are going to work on is the *educer* package for R. [Package development](https://r-pkgs.org/) has many tools and covers a lot of different aspects. The most important part to get started is [setting up your system](https://r-pkgs.org/setup.html).
+
+The educer package contains tutorials that use the [*learnr* package](https://rstudio.github.io/learnr/).
+
+
 
 ## Resources for teaching and designing exercises
 
