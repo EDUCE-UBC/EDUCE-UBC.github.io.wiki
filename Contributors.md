@@ -69,3 +69,9 @@ General ideas for exercises:
 - **Fix the error**: Provide a few code lines that do not run and contain one or more errors that users need to correct.
 - **Provide the output**: Provide the final product of code (e.g. a graph) and ask users to write the code to create it.
 - **Write code from scratch**: users need to write all of the code based on a text description.
+
+
+
+## Additional resources
+
+- [R for Data Science](https://r4ds.had.co.nz/)
