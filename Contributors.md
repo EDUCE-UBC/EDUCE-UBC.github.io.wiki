@@ -41,7 +41,7 @@ For R, we follow the [tidyverse style guide](https://style.tidyverse.org/) with 
 - In R Markdown:
   - Use dashes `-` for bullet points.
   - Use asterisks `*` for \**italicized*\* or \*\***bold**\*\*.
-  - Use three new lines before new main section `##`.
+  - Use three empty lines before new main section `##`, and one empty line after.
   - In code chunk options:
     - Always use spaces around `=`, i.e. ` = `.
     - Use dashes instead of spaces for code chunk name (if any).
