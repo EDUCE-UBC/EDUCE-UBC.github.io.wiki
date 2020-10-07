@@ -16,13 +16,13 @@ We follow these [conventions for commit message subject lines](https://chris.bea
 
 As a TA, you will clone our remotes to your computer (do NOT fork it) and push your commits directly to them:
 
-`git clone <remote address>`
+    git clone <remote address>
 
 We develop new content by following the [GitHub Flow](https://guides.github.com/introduction/flow/) model. In this workflow, there is a branch called `main` (or `master`, soon to be deprecated) that will at all times represent a working version of our content. When you start on new content in your local repo, you will be either given a branch name to work on or create and switch to a new branch named `<feature-name>`. Use a dash `-` for spaces in the branch name:
 
-`git checkout -b <feature-name>`
+    git checkout -b <feature-name>
 
-After you have finished working on a branch and the content is ready to be merged to `main`, you will issue a [pull request](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request), i.e. other members of EDUCE will do a code review, give feedback, or approve your request to merge. You can also use the pull request to ask for help with a problem, i.e. in the end, the branch won't be merged, but someone can look at your code and provide input.
+After you have finished working on a branch and the content is ready to be merged to `main`, you will issue a [pull request](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request), i.e. other members of EDUCE will do a [code review](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/reviewing-changes-in-pull-requests), give feedback, or approve your request to merge. You can also use the pull request to ask for help with a problem, i.e. in the end, the branch won't be merged, but someone can look at your code and provide input.
 
 When processing your code review changes, make use of [applying multiple suggestions in a single commit](https://github.blog/changelog/2018-11-07-batching-suggested-changes/).
 
