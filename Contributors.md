@@ -14,6 +14,8 @@ RStudio also [provides Git/GitHub integration](https://support.rstudio.com/hc/en
 
 We follow these [conventions for commit message subject lines](https://chris.beams.io/posts/git-commit/). Good subject lines are essential for collaborations, so review them carefully as you write them yourself or see them during code review and provide feedback.
 
+As you work on your code, you will often be assigned one or more [issues](https://guides.github.com/features/issues/). If your commit addresses a specific issue, link them by adding instructions in your commit footer as described [here](https://docs.github.com/en/free-pro-team@latest/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue). 
+
 As a TA, you will clone our remotes to your computer (do NOT fork it) and push your commits directly to them:
 
     git clone <remote address>
@@ -32,7 +34,7 @@ When processing your code review changes, make use of [applying multiple suggest
 
 General:
 
-- In text block, wrap code examples in backticks `` ` `` if no other formatting is available.
+- In text blocks, wrap code examples in backticks `` ` `` if no other formatting is available.
 - Indicate placeholder text that needs to be provided by the user with angular brackets `<placeholder>`, e.g. `function(argument = <value>)`.
 
 For R, we follow the [tidyverse style guide](https://style.tidyverse.org/) with the following adjustment:
