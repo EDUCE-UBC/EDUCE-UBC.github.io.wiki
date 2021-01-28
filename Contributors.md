@@ -20,7 +20,7 @@ As a TA, you will clone our remotes to your computer (do NOT fork it) and push y
 
     git clone <remote address>
 
-We develop new content by following the [GitHub Flow](https://guides.github.com/introduction/flow/) model. In this workflow, there is a branch called `main` (or `master`, soon to be deprecated) that will at all times represent a working version of our content. When you start on new content in your local repo, you will be either given a branch name to work on or create and switch to a new branch named `<feature-name>`. Use a dash `-` for spaces in the branch name:
+We develop new content by following the [GitHub Flow](https://guides.github.com/introduction/flow/) model. In this workflow, there is a branch called `main` that will at all times represent a working version of our content. When you start on new content in your local repo, you will be either given a branch name to work on or create and switch to a new branch named `<feature-name>`. Use a dash `-` for spaces in the branch name:
 
     git checkout -b <feature-name>
 
@@ -52,7 +52,7 @@ For R, we follow the [tidyverse style guide](https://style.tidyverse.org/) with 
 
 ## Markdown, R Markdown and bookdown
 
-Most of our teaching material is written in R Markdown using mostly the expanded [Markdown syntax](https://bookdown.org/yihui/rmarkdown/markdown-syntax.html)(see style guide above for additional conventions) and [R code chunks](https://bookdown.org/yihui/rmarkdown/r-code.html). 
+Most of our teaching material is written in R Markdown using mostly the expanded [Markdown syntax](https://bookdown.org/yihui/rmarkdown/markdown-syntax.html) (see style guide above for additional conventions) and [R code chunks](https://bookdown.org/yihui/rmarkdown/r-code.html). A great place to start is to follow introductions [R Markdown](https://rmarkdown.rstudio.com/lesson-1.html) and [bookdown](https://bookdown.org/yihui/bookdown/introduction.html).
 
 
 
