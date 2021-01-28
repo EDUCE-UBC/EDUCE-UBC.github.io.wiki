@@ -43,11 +43,16 @@ For R, we follow the [tidyverse style guide](https://style.tidyverse.org/) with 
 - In R Markdown:
   - Use dashes `-` for bullet points.
   - Use asterisks `*` for \**italicized*\* or \*\***bold**\*\*.
-  - Use three empty lines before new main section `##`, and one empty line after.
   - In code chunk options:
     - Always use spaces around `=`, i.e. ` = `.
-    - Use dashes instead of spaces for code chunk name (if any).
+    - Use dashes instead of spaces for code chunk names (if any).
     - The first option after the language option is not separated by a comma `,`, e.g. ` ```{r code-chunk-name, eval = TRUE}`
+
+
+
+## Markdown, R Markdown and bookdown
+
+Most of our teaching material is written in R Markdown using mostly the expanded [Markdown syntax](https://bookdown.org/yihui/rmarkdown/markdown-syntax.html)(see style guide above for additional conventions) and [R code chunks](https://bookdown.org/yihui/rmarkdown/r-code.html). 
 
 
 
@@ -77,3 +82,7 @@ General ideas for exercises:
 ## Additional resources
 
 - [R for Data Science](https://r4ds.had.co.nz/)
+- [Advanced R](https://adv-r.hadley.nz/)
+- [R Packages](https://r-pkgs.org/)
+- [R Markdown: The Definitive Guide](https://bookdown.org/yihui/rmarkdown/)
+- [bookdown: Authoring Books and Technical Documents with R Markdown](https://bookdown.org/yihui/bookdown/)
