@@ -6,9 +6,9 @@ Here are a few resources to get you started.
 
 ## Git, GitHub, and GitHub Flow
 
-If you are not familiar with Git/GitHub, here a [short overview](https://guides.github.com/introduction/git-handbook/). Please complete the [lessons 1–9 and 14 of this software carpentry tutorial](http://swcarpentry.github.io/git-novice/).
+Here is a [short overview](https://guides.github.com/introduction/git-handbook/) if you are unfamiliar with Git/GitHub. Please complete the [lessons 1–9 and 14 of this software carpentry tutorial](http://swcarpentry.github.io/git-novice/). [Happy Git and GitHub for the useR](https://happygitwithr.com) also provides an excellent entry point to Git and GitHub, particularly from an R perspective.
 
-RStudio also [provides Git/GitHub integration](https://support.rstudio.com/hc/en-us/articles/200532077?version=1.3.959&mode=desktop), and there are many other GUIs such as the official [GitHub Desktop](https://desktop.github.com/). They are an excellent point to start but often do not offer the more advanced operations of Git in the command-line tool.
+RStudio also [provides Git/GitHub integration](https://support.rstudio.com/hc/en-us/articles/200532077?version=1.3.959&mode=desktop), and there are many other GUIs such as the official [GitHub Desktop](https://desktop.github.com/). They are an excellent point to start but often do not offer the more advanced operations of Git in the command-line tool. 
 
 We follow these [conventions for committing message subject lines](https://chris.beams.io/posts/git-commit/). Good subject lines are essential for collaborations, so review them carefully as you write them yourself or see them during code review and provide feedback.
 
@@ -30,7 +30,7 @@ When processing your code review changes, make use of [applying multiple suggest
 
 General:
 
-- In text blocks, wrap code examples in backticks `` ` `` if no other formatting is available.
+- In-text blocks, wrap code examples in backticks `` ` `` if no other formatting is available.
 - Indicate placeholder text that needs to be provided by the user with angular brackets `<placeholder>`, e.g. `function(argument = <value>)`.
 
 For R, we follow the [tidyverse style guide](https://style.tidyverse.org/) with the following adjustment:
@@ -46,7 +46,7 @@ For R, we follow the [tidyverse style guide](https://style.tidyverse.org/) with 
 
 ## Markdown, R Markdown and bookdown
 
-Most of our teaching material is written in R Markdown using mostly the expanded [Markdown syntax](https://bookdown.org/yihui/rmarkdown/markdown-syntax.html) (see style guide above for additional conventions) and [R code chunks](https://bookdown.org/yihui/rmarkdown/r-code.html). A great place to start is to follow introductions [R Markdown](https://rmarkdown.rstudio.com/lesson-1.html) and [bookdown](https://bookdown.org/yihui/bookdown/introduction.html).
+Most of our teaching material is written in R Markdown using primarily the expanded [Markdown syntax](https://bookdown.org/yihui/rmarkdown/markdown-syntax.html) (see style guide above for additional conventions) and [R code chunks](https://bookdown.org/yihui/rmarkdown/r-code.html). A great place to start is to follow the introductions to [R Markdown](https://rmarkdown.rstudio.com/lesson-1.html) and [bookdown](https://bookdown.org/yihui/bookdown/introduction.html).
 
 ## The *educer* package
 
@@ -71,6 +71,7 @@ General ideas for exercises:
 
 - [R for Data Science](https://r4ds.had.co.nz/)
 - [Advanced R](https://adv-r.hadley.nz/)
+- [Happy Git and GitHub for the useR](https://happygitwithr.com)
 - [R Packages](https://r-pkgs.org/)
 - [R Markdown: The Definitive Guide](https://bookdown.org/yihui/rmarkdown/)
 - [bookdown: Authoring Books and Technical Documents with R Markdown](https://bookdown.org/yihui/bookdown/)
